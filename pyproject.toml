@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "ewestpay"
+version = "1.0.0"
+description = "SDK oficial de ewestpay para Python — procesa cobros desde tu servidor."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "ewestpay", email = "dev@ewestpay.com" }
+]
+keywords = ["ewestpay", "payments", "sdk", "pagos", "chile"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Office/Business :: Financial",
+]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.urls]
+Homepage = "https://ewestpay.com/developers"
+Repository = "https://github.com/Carlos-Jara-Vicencio/ewestpay-ewestpay-python"
+"Bug Tracker" = "https://github.com/Carlos-Jara-Vicencio/ewestpay-ewestpay-python/issues"
+
+[tool.setuptools.py-modules]
+modules = ["ewestpay"]
